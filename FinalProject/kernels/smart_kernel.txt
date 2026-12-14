@@ -1,0 +1,4 @@
+# Smart filter kernel (linear_filter_3x3 divides by the sum, 16)
+1 2 1
+2 4 2
+1 2 1

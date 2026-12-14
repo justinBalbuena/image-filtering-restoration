@@ -1,0 +1,19 @@
+# This folder holds several course projects; only the final project goes in this repo
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/run_app.py
+!/FinalProject/
+
+# Python / PyCharm / build files
+__pycache__/
+*.pyc
+.venv/
+.idea/
+build/
+dist/
+*.spec
+
+# Images produced while using the program
+/FinalProject/outputs/
