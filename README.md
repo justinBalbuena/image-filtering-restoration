@@ -48,3 +48,8 @@ The program is created in `dist\ImageFilteringApp.exe`.
 | `FinalProject/main_window.py`, `parameter_dialog.py` | The GUI (PySide6) |
 | `FinalProject/system_tests.py` | Test run of every filter in both color modes |
 | `FinalProject/kernels/` | Example kernel files |
+
+## Use of AI
+
+As allowed by the course, an AI assistant (Claude) was used for the GUI, input/output and program
+framework, test scripts, and explanations. The image processing algorithms were written by me.
